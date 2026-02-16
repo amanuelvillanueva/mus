@@ -1,0 +1,29 @@
+mus-card-game/
+├── README.md
+├── requirements.txt
+├── setup.py
+├── main.py
+├── config.py
+├── src/
+│   ├── __init__.py
+│   ├── card.py
+│   ├── deck.py
+│   ├── player.py
+│   ├── ai.py
+│   ├── game.py
+│   ├── scoring.py
+│   └── ui.py
+├── assets/
+│   ├── images/
+│   │   ├── cards/
+│   │   ├── ui/
+│   │   └── logos/
+│   └── fonts/
+│       └── FreeMonoBold.ttf
+├── tests/
+│   ├── __init__.py
+│   ├── test_card.py
+│   ├── test_deck.py
+│   ├── test_scoring.py
+│   └── test_game.py
+└── .gitignore

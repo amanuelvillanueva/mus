@@ -1,0 +1,55 @@
+
+limus:     formato del fichero elf32-i386
+
+Secciones:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .interp       00000013  08048134  08048134  00000134  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .note.ABI-tag 00000020  08048148  08048148  00000148  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .note.gnu.build-id 00000024  08048168  08048168  00000168  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .gnu.hash     00000044  0804818c  0804818c  0000018c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .dynsym       000002f0  080481d0  080481d0  000001d0  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .dynstr       0000025b  080484c0  080484c0  000004c0  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .gnu.version  0000005e  0804871c  0804871c  0000071c  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  7 .gnu.version_r 00000040  0804877c  0804877c  0000077c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .rel.dyn      00000008  080487bc  080487bc  000007bc  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .rel.plt      00000138  080487c4  080487c4  000007c4  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 10 .init         00000030  080488fc  080488fc  000008fc  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 11 .plt          00000280  0804892c  0804892c  0000092c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 12 .text         00011f2c  08048bb0  08048bb0  00000bb0  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .fini         0000001c  0805aadc  0805aadc  00012adc  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 14 .rodata       00001a50  0805aaf8  0805aaf8  00012af8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 15 .eh_frame     00000004  0805c548  0805c548  00014548  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 16 .ctors        00000008  0805def8  0805def8  00014ef8  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 17 .dtors        00000008  0805df00  0805df00  00014f00  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 18 .jcr          00000004  0805df08  0805df08  00014f08  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 19 .dynamic      000000e0  0805df0c  0805df0c  00014f0c  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 20 .got          00000008  0805dfec  0805dfec  00014fec  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 21 .got.plt      000000a8  0805dff4  0805dff4  00014ff4  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 22 .data         00000134  0805e0a0  0805e0a0  000150a0  2**5
+                  CONTENTS, ALLOC, LOAD, DATA
+ 23 .bss          000002dc  0805e1e0  0805e1e0  000151d4  2**5
+                  ALLOC
+ 24 .comment      00000054  00000000  00000000  000151d4  2**0
+                  CONTENTS, READONLY

@@ -1,0 +1,503 @@
+/lib/ld-linux.so.2
+libSDL-1.2.so.0
+__gmon_start__
+_Jv_RegisterClasses
+SDL_WM_SetIcon
+_init
+SDL_GetError
+SDL_UpperBlit
+SDL_GetTicks
+SDL_WM_SetCaption
+SDL_MapRGB
+SDL_RWFromMem
+SDL_PollEvent
+SDL_Init
+SDL_UpdateRect
+SDL_SetVideoMode
+SDL_Quit
+SDL_LoadBMP_RW
+SDL_FreeSurface
+SDL_GetMouseState
+SDL_SetColorKey
+_fini
+libSDL_image-1.2.so.0
+IMG_Load_RW
+libSDL_ttf-2.0.so.0
+TTF_OpenFontRW
+TTF_Init
+TTF_Quit
+TTF_RenderUTF8_Blended
+libc.so.6
+_IO_stdin_used
+srand
+perror
+time
+__stack_chk_fail
+printf
+read
+lseek
+memcpy
+malloc
+close
+open
+strcmp
+__libc_start_main
+free
+__cxa_atexit
+_edata
+__bss_start
+_end
+GLIBC_2.4
+GLIBC_2.1.3
+GLIBC_2.0
+PTRh`
+gfff
+ [^]
+,[^_]
+,[^_]
+0[^]
+gfff
+gfff
+@[^]
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+.f-p
+gfff
+gfff
+gfff
+[^_]
+Error opening resource file
+Unable to find '%s' in the resource file!
+Unable to load bitmap: %s
+FreeMonoBold.ttf
+Error en el calculo de pares
+Error en calculo en juego
+Reparto
+Me toca repartir
+Me doy Mus
+Musete
+Mus por favor
+Yo quiero Mus
+Para m
+ Mus
+No hay Mus
+Corto el Mus
+Que hable la mano
+Que hablen
+Se acab
+ la baraja...
+Se acabaron las cartas...
+Dame 1
+Quiero 1
+Para m
+lo 1
+Necesito 1
+chame 1
+Dame 1 carta
+Dame 1 Rey
+Dame 1 buena
+Dame 2
+Quiero 2
+Para m
+Necesito 2
+chame 2
+Dame 2 cartas
+Dame 2 Reyes
+Dame 2 buenas
+Dame 3
+Quiero 3
+Para m
+Necesito 3
+chame 3
+Dame 3 cartas
+Dame 3 Reyes
+Dame 3 buenas
+Dame 4
+Quiero 4
+Quiero todas
+Para m
+Dame todas
+Necesito 4
+chame 4
+Dame 4 cartas
+Dame 4 Reyes
+Dame 4 buenas
+Y para m
+Y yo me doy 1
+Y para m
+Y yo me doy 2
+Y para m
+Y yo me doy 3
+Y para m
+Y yo me doy 4
+Jugamos a grande
+A grande
+A ver esa grande
+Jugamos a chica
+A chica
+A ver esa chica
+Jugamos a pares
+A pares
+A ver esos pares
+Jugamos a juego
+A juego
+A ver ese juego
+Jugamos al punto
+Al punto
+A ver ese punto
+Paso
+Yo Paso
+Envido
+Te echo 2
+Cinco
+Te echo 5
+rdago
+No quiero
+Quiero
+Lo veo
+Envido m
+Dos m
+Cinco m
+No tengo pares
+No hice pares
+Tengo pares
+Tengo pares, y buenos
+Hice pares
+No tengo juego
+No hice juego
+Tengo juego
+Tengo juego, y bueno
+Hice juego
+El primer Rey reparte
+Mus Corrido y sin se
+Ganamos la grande
+Ganamos el 
+rdago a grande
+Ganamos la chica
+Ganamos el 
+rdago a chica
+Ganamos los pares
+Ganamos el 
+rdago a pares
+Una de mi par
+Dos de mis medias
+Tres de mis duples
+Ganamos el juego
+Ganamos el 
+rdago a juego
+Ganamos el ordago a juego
+Dos de mi juego
+Tres de mi 31
+Ganamos el punto
+Ganamos el 
+rdago al punto
+Ganamos una del punto
+Ganamos este juego
+Ganamos la partida
+Yo soy Ignacio
+Yo soy Ignacio, tu compa
+Yo soy Cipriano
+Yo soy Cipriano, tu compa
+Yo soy Faustino
+Yo soy Faustino, tu compa
+Yo soy Irina
+Yo soy Irina, tu compa
+Yo soy Alberto
+Yo soy Alberto, tu compa
+Yo soy Donato
+Yo soy Donato, tu compa
+Yo soy Elidio
+Yo soy Elidio, tu compa
+Yo soy Timoteo
+Yo soy Timoteo, tu compa
+Empezamos la partida
+ Error initiating SDL video, %s
+icono.bmp
+graphics.gph
+Error iniciando modo de video %s
+LIMUS v0.51 - Juego de Mus para Linux
+logobig.png
+logosmall.png
+logogris.png
+fondo.png
+menu.png
+botones.png
+bot1.png
+bot2.png
+marcador.png
+marcrojo.png
+nums.png
+tapa.png
+cartas.png
+smallcartas.png
+conf1.png
+conf2.png
+conf3.png
+signs.png
+selec1.png
+selec2.png
+selec3.png
+selec4.png
+selec5.png
+torn1.png
+torn2.png
+web.png
+graphics.gph
+GCC: (Ubuntu/Linaro 4.5.2-8ubuntu4) 4.5.2
+GCC: (Ubuntu/Linaro 4.5.2-8ubuntu3) 4.5.2
+.symtab
+.strtab
+.shstrtab
+.interp
+.note.ABI-tag
+.note.gnu.build-id
+.gnu.hash
+.dynsym
+.dynstr
+.gnu.version
+.gnu.version_r
+.rel.dyn
+.rel.plt
+.init
+.text
+.fini
+.rodata
+.eh_frame
+.ctors
+.dtors
+.jcr
+.dynamic
+.got
+.got.plt
+.data
+.bss
+.comment
+crtstuff.c
+__CTOR_LIST__
+__DTOR_LIST__
+__JCR_LIST__
+__do_global_dtors_aux
+completed.6155
+dtor_idx.6157
+frame_dummy
+__CTOR_END__
+__FRAME_END__
+__JCR_END__
+__do_global_ctors_aux
+limus.c
+screen
+fondo
+marcador
+nums
+menu
+tapa
+botones
+cartas
+smallcartas
+texto
+bot1
+bot2
+conf1
+conf2
+conf3
+signs
+selec1
+selec2
+selec3
+selec4
+selec5
+torn1
+torn2
+logobig
+logosmall
+logogris
+marcrojo
+fuente
+colores
+textsrc
+textdes
+speed
+mano
+flag
+tempflag
+step
+cutter
+comsignal
+muscorrido
+posjugador
+counter
+repi
+repj
+seemycards
+vuelta
+screenflag
+gamer
+dispgamer
+fixgamer
+napuestas
+marcflag
+grande
+chica
+pares
+juego
+gwinner
+cwinner
+pwinner
+jwinner
+risk
+apuestag
+apuestac
+apuestap
+apuestaj
+puntos
+juegos
+descarte
+querermus
+apostador
+apuestaold
+envite
+ordagoflag
+maxpuntos
+maxjuegos
+tengopares
+paresequipo
+tengojuego
+juegoequipo
+gadress
+_GLOBAL_OFFSET_TABLE_
+__dso_handle
+__init_array_end
+__init_array_start
+_DYNAMIC
+data_start
+SDL_FreeSurface
+descarta
+IMG_Load_RW
+srand@@GLIBC_2.0
+open@@GLIBC_2.0
+cuentacartas
+__cxa_atexit@@GLIBC_2.1.3
+__libc_csu_fini
+quieromus
+_start
+intro
+GetBufferFromResource
+LoadFont
+SDL_WM_SetCaption
+__gmon_start__
+_Jv_RegisterClasses
+_fp_hw
+selectscreen
+findejuego
+_fini
+obtainevent
+TTF_Init
+tournament
+printscreen
+SDL_GetTicks
+updatemarc
+SDL_PollEvent
+__libc_start_main@@GLIBC_2.0
+LoadBitmap
+SDL_SetColorKey
+SDL_SetVideoMode
+read@@GLIBC_2.0
+perror@@GLIBC_2.0
+_IO_stdin_used
+free@@GLIBC_2.0
+atexit
+startgame
+__data_start
+SDL_MapRGB
+expn
+selscreen
+selevent
+nases
+SDL_UpperBlit
+TTF_OpenFontRW
+SDL_Init
+vchica
+vgrande
+numerodedescartes
+renewplayers
+renewnapuestas
+memcpy@@GLIBC_2.0
+envitejuego
+quitacartasdemesa
+envitegrande
+__DTOR_END__
+__libc_csu_init
+printf@@GLIBC_2.0
+SDL_RWFromMem
+time2
+close@@GLIBC_2.0
+writephrase
+unrisk
+time@@GLIBC_2.0
+__bss_start
+malloc@@GLIBC_2.0
+nreyes
+SDL_GetMouseState
+__stack_chk_fail@@GLIBC_2.4
+startconfig
+changescreen
+TTF_RenderUTF8_Blended
+SDL_UpdateRect
+incspeed
+reparto
+copiabaraja
+vjuego
+TTF_Quit
+pulsadodemouse
+SDL_LoadBMP_RW
+SDL_WM_SetIcon
+_end
+envitepares
+SDL_Quit
+rand@@GLIBC_2.0
+vpares
+selectevent
+lseek@@GLIBC_2.0
+time1
+envitechica
+SDL_GetError
+_edata
+myexit
+getcom
+baraja_new
+strcmp@@GLIBC_2.0
+getsignal
+envitepunto
+exit@@GLIBC_2.0
+LoadImage
+__i686.get_pc_thunk.bx
+main
+_init

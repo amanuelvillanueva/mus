@@ -1,0 +1,19 @@
+            ;-- section..text:
+            ;-- .text:
+            ;-- _start:
+            ;-- eip:
+┌ 34: entry0 ();
+│           0x08048bb0      31ed           xor ebp, ebp                ; [13] -r-x section size 73516 named .text
+│           0x08048bb2      5e             pop esi
+│           0x08048bb3      89e1           mov ecx, esp
+│           0x08048bb5      83e4f0         and esp, 0xfffffff0
+│           0x08048bb8      50             push eax
+│           0x08048bb9      54             push esp
+│           0x08048bba      52             push edx
+│           0x08048bbb      6860aa0508     push sym.__libc_csu_fini    ; 0x805aa60 ; "U\x89\xe5]\u00cb\x1c$\u00d0\x90\x90\x90\x90\x90\x90U\x89\xe5S\xe8\xec\xff\xff\xff\x81\xc3{5"
+│           0x08048bc0      6800aa0508     push sym.__libc_csu_init    ; 0x805aa00 ; "U\x89\xe5WVS\xe8Z"
+│           0x08048bc5      51             push ecx                    ; char **envp
+│           0x08048bc6      56             push esi                    ; char **argv
+│           0x08048bc7      689fa40508     push main                   ; 0x805a49f ; "U\x89\xe5\x83\xe4\xf0\x83\xec \xc7\x05|\xe4\x05\b(" ; int argc
+│           0x08048bcc      e80bfeffff     call sym.imp.__libc_start_main
+└           0x08048bd1      f4             hlt
