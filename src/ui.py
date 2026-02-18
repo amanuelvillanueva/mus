@@ -11,6 +11,10 @@ class GameUI:
     def __init__(self, config: Config):
         """Initialize UI"""
         self.config = config
+        
+        # Initialize pygame before using any pygame functionality
+        pygame.init()
+        
         self.screen = pygame.display.set_mode(
             (config.SCREEN_WIDTH, config.SCREEN_HEIGHT)
         )
