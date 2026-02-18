@@ -56,11 +56,32 @@ MUS is a traditional Spanish card game played with a 40-card Spanish deck (no 8s
 ### Setup
 ```bash
 # Clone repository
-git clone https://github.com/amanuelvillanueva/mus-card-game.git
-cd mus-card-game
+git clone https://github.com/amanuelvillanueva/mus.git
+cd mus
 
 # Install dependencies
 pip install -r requirements.txt
 
 # Run game
 python main.py
+```
+
+## Project Structure
+
+```
+mus/
+├── src/              # Source code
+│   ├── card.py       # Card class
+│   ├── deck.py       # Deck class
+│   ├── player.py     # Player class
+│   ├── ai.py         # AI logic
+│   ├── game.py       # Game controller
+│   ├── scoring.py    # Scoring system
+│   └── ui.py         # User interface
+├── tests/            # Unit tests
+│   └── test_scoring.py
+├── assets/           # Game assets
+│   └── fonts/        # Font files
+├── main.py           # Entry point
+├── config.py         # Game configuration
+└── requirements.txt  # Dependencies
