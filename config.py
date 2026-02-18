@@ -1,5 +1,5 @@
 """
-Configuration for LIMUS Game
+Configuration for MUS Game. Spanish vasque card game
 """
 
 class Config:
