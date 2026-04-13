@@ -1,5 +1,5 @@
 # mus
-mus Spanis card game (vasque)
+mus Spanish card game (vasque)
 # LIMUS - Spanish Card Game (MUS)
 
 **Reconstructed from original v0.51 (2011)**
